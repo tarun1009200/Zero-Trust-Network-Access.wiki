@@ -1,5 +1,5 @@
 Welcome to the Zero-Trust-Network-Access wiki
-![alt](url)
+
 Zero Trust Network Access (ZTNA) represents a modern security standard that ensures
 controlled, context-aware, and segmented access to organizational resources. Unlike conventional
 perimeter-based security models which basically trust internal users while focusing defenses on
@@ -96,6 +96,4 @@ stop compromise, prevent lateral movement of threats, and block data loss based 
 tenets of the zero trust security model. Such a model puts aside the traditional &quot;network
 perimeter&quot;—inside of which all devices and users are trusted and given broad permissions—in
 favor of least-privileged, direct-to-app connectivity that forgoes network-based connectivity
-and provides granular micro-segmentation.![alt](
-<img width="512" height="633" alt="image" src="https://github.com/user-attachments/assets/5e558f94-d875-4d5e-ba49-4f39c5e57351" />
-)
+and provides granular micro-segmentation.
