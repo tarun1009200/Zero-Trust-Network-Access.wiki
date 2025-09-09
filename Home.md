@@ -96,6 +96,6 @@ stop compromise, prevent lateral movement of threats, and block data loss based 
 tenets of the zero trust security model. Such a model puts aside the traditional &quot;network
 perimeter&quot;—inside of which all devices and users are trusted and given broad permissions—in
 favor of least-privileged, direct-to-app connectivity that forgoes network-based connectivity
-and provides granular micro-segmentation.![al
-<img width="512" height="633" alt="image" src="https://github.com/user-attachments/assets/626d9dd2-8a39-4808-819e-ab77e2a29a20" />
-t](url)
+and provides granular micro-segmentation.![alt](
+<img width="512" height="633" alt="image" src="https://github.com/user-attachments/assets/5e558f94-d875-4d5e-ba49-4f39c5e57351" />
+)
